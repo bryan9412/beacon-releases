@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9.0",
+  "versionCode": 10,
+  "versionName": "0.10.0",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.9.0/beacon-cuba-0.9.0.apk",
-  "sha256": "8c894b6e83b5e6f3c76ec387789bdca205b483fce4ad7bb80922bdb58994469d",
-  "notes": "Rediseno visual: pestanas Inicio, Servicios y Paquetes, con anillos de capacidad."
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.10.0/beacon-cuba-0.10.0.apk",
+  "sha256": "d3a832492a925f625eb4e68812f571a68ac4e8ce56f64193963b91a2abfe13e4",
+  "notes": "Inicio con el saldo leido de la respuesta de ETECSA, tarjetas de recursos, iconos grandes y anillos de colores."
 }
