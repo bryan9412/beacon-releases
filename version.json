@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.11.0",
+  "versionCode": 14,
+  "versionName": "0.12.0",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.11.0/beacon-cuba-0.11.0.apk",
-  "sha256": "dd7e9a1f3cc479f963003dcdf4a745f29f362d49aef43da2b01d9bb8154d5cd4",
-  "notes": "Iconos en cuadros de color en toda la app, fichas compactas en Servicios y Paquetes, y lectura de las respuestas reales de ETECSA."
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.12.0/mi-linea-0.12.0.apk",
+  "sha256": "279115b9b772481b84236a7852dd34a8abd947781fda12d0c9ca41cef77b130c",
+  "notes": "Icono nuevo (telefono con anillo de capacidad) y nombre Mi Linea."
 }
