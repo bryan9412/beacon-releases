@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8.0",
+  "versionCode": 9,
+  "versionName": "0.9.0",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.8.0/beacon-cuba-0.8.0.apk",
-  "sha256": "9f9f5a614fb3e202366685614aab7fbcb7a2362de8345f248e661de813d27492",
-  "notes": "Las actualizaciones se descargan dentro de la app con barra de progreso."
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.9.0/beacon-cuba-0.9.0.apk",
+  "sha256": "8c894b6e83b5e6f3c76ec387789bdca205b483fce4ad7bb80922bdb58994469d",
+  "notes": "Rediseno visual: pestanas Inicio, Servicios y Paquetes, con anillos de capacidad."
 }
