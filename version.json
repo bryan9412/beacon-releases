@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.10.2",
+  "versionCode": 13,
+  "versionName": "0.11.0",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.10.2/beacon-cuba-0.10.2.apk",
-  "sha256": "2976872222cf15acdb1f68709fbd5afdef32ac178e7e9c2bcf0aa58e6c8b8741",
-  "notes": "Franja de cuando recargar, boton Reintentar y reintento automatico en consultas."
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.11.0/beacon-cuba-0.11.0.apk",
+  "sha256": "dd7e9a1f3cc479f963003dcdf4a745f29f362d49aef43da2b01d9bb8154d5cd4",
+  "notes": "Iconos en cuadros de color en toda la app, fichas compactas en Servicios y Paquetes, y lectura de las respuestas reales de ETECSA."
 }
