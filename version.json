@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.10.1",
+  "versionCode": 12,
+  "versionName": "0.10.2",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.10.1/beacon-cuba-0.10.1.apk",
-  "sha256": "b4b68f1f957f75d1613bb24eb715aade1bf6539960bc5b69838408da33b4d6e7",
-  "notes": "Datos, minutos y SMS dentro de la cabecera de inicio."
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.10.2/beacon-cuba-0.10.2.apk",
+  "sha256": "2976872222cf15acdb1f68709fbd5afdef32ac178e7e9c2bcf0aa58e6c8b8741",
+  "notes": "Franja de cuando recargar, boton Reintentar y reintento automatico en consultas."
 }
