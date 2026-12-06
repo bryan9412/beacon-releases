@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10.0",
+  "versionCode": 11,
+  "versionName": "0.10.1",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.10.0/beacon-cuba-0.10.0.apk",
-  "sha256": "d3a832492a925f625eb4e68812f571a68ac4e8ce56f64193963b91a2abfe13e4",
-  "notes": "Inicio con el saldo leido de la respuesta de ETECSA, tarjetas de recursos, iconos grandes y anillos de colores."
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.10.1/beacon-cuba-0.10.1.apk",
+  "sha256": "b4b68f1f957f75d1613bb24eb715aade1bf6539960bc5b69838408da33b4d6e7",
+  "notes": "Datos, minutos y SMS dentro de la cabecera de inicio."
 }
