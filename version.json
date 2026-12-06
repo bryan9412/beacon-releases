@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.12.0",
+  "versionCode": 16,
+  "versionName": "0.13.0",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.12.0/mi-linea-0.12.0.apk",
-  "sha256": "279115b9b772481b84236a7852dd34a8abd947781fda12d0c9ca41cef77b130c",
-  "notes": "Icono nuevo (telefono con anillo de capacidad) y nombre Mi Linea."
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.13.0/mi-linea-0.13.0.apk",
+  "sha256": "11a6e565642c074ebbf060ce95fa04fea0efe4505e0c30090f578b6cf5e968e7",
+  "notes": "Confirmacion automatica en las compras, paquetes y servicios en una sola lista, accesos rapidos editables y diagnostico del portal de Nauta Hogar."
 }
