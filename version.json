@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.16.0",
+  "versionCode": 21,
+  "versionName": "0.17.0",
   "url": "https://github.com/bryan9412/beacon-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.16.0/mi-linea-0.16.0.apk",
+  "apk": "https://github.com/bryan9412/beacon-releases/releases/download/v0.17.0/mi-linea-0.17.0.apk",
   "sha256": "f196b6d229949bc2fbe8726beae9da29241b0b6974a2c19808c617198599b8b7",
-  "notes": "Pantalla Wi-Fi nueva: anillo con el tiempo disponible, consumido, cuenta, boton grande de conectar o cerrar sesion y avisos."
+  "notes": "Cierre de sesion y tiempo restante como los hace la propia pagina del portal (POST a LogoutServlet y EtecsaQueryServlet), sin contrasena."
 }
